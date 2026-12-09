@@ -1,0 +1,11 @@
+[project]
+name = "diag-agent"
+version = "0.1.0"
+description = "简历项目二：诊断 Agent（第 9–16 周）"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+# TODO: 按需补充依赖；如需打包/发布再添加 [build-system]

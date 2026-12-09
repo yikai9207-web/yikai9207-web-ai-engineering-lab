@@ -10,15 +10,20 @@
 
 ```
 .
-├── README.md   # 项目说明
-└── .gitignore  # Git 忽略规则
+├── PLAN.md                     # 10 个月精细学习计划（打勾用）
+├── LOG.md                      # 极简进度日志（每次收尾写 3 行）
+├── notes/                      # 速查笔记与架构图
+│   ├── 01-python-async-pydantic.md
+│   ├── 02-native-tool-calling.md
+│   └── 03-rag-eval-notes.md
+├── phase1-foundations/         # 第 1–4 周基础实验代码
+│   ├── week01-async-fastapi/
+│   ├── week02-native-tools/
+│   ├── week03-mini-rag/
+│   └── week04-langgraph-intro/
+├── project1-rag-assistant/     # 第 5–8 周：简历项目一（独立 pyproject.toml）
+└── project2-diag-agent/        # 第 9–16 周：简历项目二（独立 pyproject.toml）
 ```
-
-后续会按实验主题逐步添加子目录，例如：
-
-- `examples/` — 可运行的示例代码
-- `notes/` — 学习笔记与总结
-- `projects/` — 独立的小型项目
 
 ## 开始使用
 
